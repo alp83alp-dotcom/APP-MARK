@@ -1,0 +1,25 @@
+{
+  "name": "Panel de Marcadores",
+  "short_name": "Marcadores",
+  "description": "Dashboard móvil de enlaces, instalable como app.",
+  "id": "panel-marcadores-pwa",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

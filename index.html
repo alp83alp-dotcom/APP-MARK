@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Dashboard móvil de marcadores, instalable como app.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <title>Panel de Marcadores</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PWA móvil instalable</p>
+        <h1>Panel de Marcadores</h1>
+      </div>
+      <div class="install-box"><button id="installBtn" class="install-btn hidden">Instalar</button><div id="installHint" class="install-hint hidden">Si Chrome no muestra instalación automática, abre el menú ⋮ y usa <strong>Agregar a pantalla principal</strong> o <strong>Instalar app</strong>.</div></div>
+    </header>
+
+    <section class="hero-card">
+      <div class="hero-text">
+        <h2>Todo tu archivo de enlaces en una sola app</h2>
+        <p>Navega por categorías, busca en tiempo real y abre enlaces con un toque.</p>
+      </div>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="controls">
+      <label class="search-wrap">
+        <span>🔎</span>
+        <input id="searchInput" type="search" placeholder="Buscar por nombre, dominio o carpeta..." autocomplete="off">
+      </label>
+      <div id="quickFilters" class="quick-filters"></div>
+    </section>
+
+    <main class="content">
+      <section>
+        <div class="section-header">
+          <h3>Categorías</h3>
+          <button id="expandToggle" class="ghost-btn">Expandir todo</button>
+        </div>
+        <div id="categories" class="categories"></div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h3>Resultados</h3>
+          <span id="resultCount" class="muted"></span>
+        </div>
+        <div id="results" class="results"></div>
+      </section>
+    </main>
+  </div>
+  <script src="bookmarks-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
